@@ -1,0 +1,32 @@
+@import "tailwindcss";
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.boztxt1{
+    color: #666;
+    font-size: 14px;
+}
+.boztxt2{
+    color: #17253a;
+    font-weight: 300;
+    font-size: 17px;
+}
+.iconfoot{
+    padding: 15px;
+    border-radius: 50%;
+    background-color: #ebe6e6;
+    font-size: 25px;
+}
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+.hide-scrollbar {
+-ms-overflow-style: none;  
+scrollbar-width: none;     
+}
+.header{
+    position: fixed;
+}
